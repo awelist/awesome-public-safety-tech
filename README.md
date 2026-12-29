@@ -4,6 +4,12 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
+> A curated list of resources for public safety technology, emergency dispatch systems (CAD), disaster response platforms, early warning systems, and first responder communications.
+
+Public safety technology encompasses the software engines, emergency data exchanges, spatial dispatch networks, and sensor platforms designed to enhance emergency response, crisis management, and community protection. This list is intended for emergency services personnel, disaster response software engineers, public safety GIS analysts, and municipal crisis leads.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Computer-Aided Dispatch (CAD) & 911 Systems](#computer-aided-dispatch-cad-911-systems)
@@ -15,12 +21,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of resources for public safety technology, emergency dispatch systems (CAD), disaster response platforms, early warning systems, and first responder communications.
-
-Public safety technology encompasses the software engines, emergency data exchanges, spatial dispatch networks, and sensor platforms designed to enhance emergency response, crisis management, and community protection. This list is intended for emergency services personnel, disaster response software engineers, public safety GIS analysts, and municipal crisis leads.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Computer-Aided Dispatch (CAD) & 911 Systems
 
